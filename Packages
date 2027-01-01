@@ -1,11 +1,11 @@
 Package: syscheck
-Version: 1.0.0
+Version: 1.2.0
 Architecture: all
 Maintainer: Mr_solven <fortnitrm2@gmail.com>
-Filename: ./syscheck_1.0.0_all.deb
+Filename: ./syscheck_1.2.0_all.deb
 Size: 8644
-MD5sum: ee0c6b8225013722239d52029394d0d4
-SHA256: 654d443b0b3c66c46910785ce8fb532b5aafefa6451b96c72399d1fb55421d7d
+MD5sum: 1fd5fbd044c698b8d526c2026c86794c
+SHA256: b9c3e600de156af81d011d3943b2b927c39621e173d22a6933775688cc3cfd7a
 Description: Termux System Checker
 Homepage: https://github.com/Mr_solven/syscheck-repo
 
